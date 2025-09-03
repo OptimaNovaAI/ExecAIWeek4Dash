@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Executive AI Masterclass · Week 4 Dashboard</title>
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: #15171c;
+      --text: #e8e8ea;
+      --muted: #aeb2b8;
+      --link: #7da7ff;
+      --accent: #7da7ff;
+      --border: #2b2f36;
+    }
+    [data-theme="light"] {
+      --bg: #ffffff;
+      --card: #f6f7f9;
+      --text: #1a1d21;
+      --muted: #5a6573;
+      --link: #0a58ff;
+      --accent: #0a58ff;
+      --border: #e2e6eb;
+    }
+    html, body {
+      height: 100%;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .title h1 {
+      font-size: 22px;
+      margin: 0 0 2px 0;
+    }
+    .title p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 10px 14px;
+      font-size: 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: transform 0.02s ease, background 0.2s ease, border-color 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    .card h3 {
+      margin: 14px 0 6px;
+      font-size: 16px;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    .footer {
+      margin-top: 26px;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 8px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .qna details {
+      margin: 6px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: transparent;
+    }
+    .qna summary {
+      cursor: pointer;
+      font-weight: 600;
+      outline: none;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    .switch {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 12px;
+      font-size: 13px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    a {
+      color: var(--link);
+    }
+    .callout {
+      border-left: 3px solid var(--accent);
+      background: rgba(125,167,255,0.08);
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Executive AI Masterclass · Week 4 Dashboard <span class="badge">Interactive</span></h1>
+        <p class="muted">KPI storytelling, 12‑month scenario matrix, and a board‑ready FAQ. Use the buttons to open artifacts and take action.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://gamma.app/docs/Advanced-Decision-Frameworks-for-AI-shvfrni69ebng58" target="_blank" rel="noopener">Open Deck</a>
+        <a class="btn primary" href="https://calendly.com/joepaul11/executive-ai-masterclass" target="_blank" rel="noopener">Book Your 1‑on‑1</a>
+        <a class="btn" href="https://h78qg67wqjl.typeform.com/to/u0FFITLn" target="_blank" rel="noopener">Take 2‑Minute Survey</a>
+        <button id="themeBtn" class="switch" aria-label="Toggle theme">Toggle theme</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>KPI Storytelling and Q4 Forecast</h2>
+        <p class="muted">Paste your latest KPI table below. Keep the executive narrative to three parts: what is working, what is wobbling, what we will do next.</p>
+        <h3>Executive Narrative</h3>
+        <ul>
+          <li><strong>What is working:</strong> <em>Summarize top drivers in plain English.</em></li>
+          <li><strong>What is wobbling:</strong> <em>Call out risks, anomalies, and second‑order effects.</em></li>
+          <li><strong>What we will do next:</strong> <em>List 3 decisive moves with owners and dates.</em></li>
+        </ul>
+
+        <h3>Q4 Forecast Table</h3>
+        <table aria-label="Q4 Forecast">
+          <thead>
+            <tr><th>Metric</th><th>October</th><th>November</th><th>December</th><th>Method</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Revenue</td><td></td><td></td><td></td><td>e.g., 5% MoM growth from trailing 3‑month average</td></tr>
+            <tr><td>Gross Margin</td><td></td><td></td><td></td><td>e.g., margin mix adjusted for promo cadence</td></tr>
+            <tr><td>Win Rate</td><td></td><td></td><td></td><td>e.g., rolling conversion uplift from last cohort</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>12‑Month Scenario Matrix</h2>
+        <p class="muted">Two axes to consider: demand volatility and regulatory tightness. Name each quadrant, add a four‑line vignette, list five leading indicators with precise triggers.</p>
+
+        <h3>Scenarios</h3>
+        <table aria-label="Scenario Matrix">
+          <thead>
+            <tr><th>Scenario</th><th>Vignette</th><th>Leading Indicators + Triggers</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tailwinds</strong></td>
+              <td>Demand steady, policy stable. Hiring modestly up. Unit economics improve on mix.</td>
+              <td>
+                • Qualified leads ≥ target for 3 weeks<br/>
+                • CSAT ≥ 90 for 6 weeks<br/>
+                • Win rate ≥ 28% for 2 months<br/>
+                • Regulatory pipeline shows no new rules in 60 days<br/>
+                • CAC payback ≤ 6 months
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Whiplash</strong></td>
+              <td>Demand spikes then drops. Teams need guardrails. Focus shifts to resilient channels.</td>
+              <td>
+                • Lead variance > 2σ week‑over‑week<br/>
+                • Cart abandonment +4 pts<br/>
+                • Support queue time > 4 min<br/>
+                • Budget reforecast requested by finance<br/>
+                • Vendor SLAs breach twice in 30 days
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Squeeze</strong></td>
+              <td>Policy gets tighter. Buyers slow approvals. Emphasize trust, compliance, and ROIs.</td>
+              <td>
+                • New compliance checklist released<br/>
+                • Legal review time +30%<br/>
+                • Enterprise pilots delayed > 2 weeks<br/>
+                • RFPs require new attestations<br/>
+                • Audit findings open > 14 days
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Crosswinds</strong></td>
+              <td>Mixed signals. Deliver against core plays while testing 1 or 2 bold bets.</td>
+              <td>
+                • Mixed conversion trend 3 consecutive weeks<br/>
+                • Churn ± 0.5 pt week‑over‑week<br/>
+                • Pipeline push rate > 25%<br/>
+                • Macro index signals uncertainty<br/>
+                • Stakeholder sentiment split in surveys
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>30‑60‑90 Plans</h3>
+        <ul>
+          <li><strong>30 days:</strong> Lock weekly KPI reviews, set triggers and owners, fix two bottlenecks.</li>
+          <li><strong>60 days:</strong> Pilot one automation that removes a full step from a core workflow.</li>
+          <li><strong>90 days:</strong> Ship a board‑ready update with results, lessons, and next moves.</li>
+        </ul>
+        <h3>No‑Regrets Moves</h3>
+        <p>Standardize prompts, data hygiene, and handoffs. Instrument your funnel and service flows. Train managers to interpret AI outputs and ask second‑order questions.</p>
+        <h3>Bold Bet</h3>
+        <p>Stand up a narrow custom GPT for your highest‑value workflow, connected to your docs and SOPs. Start with one team and one measurable win.</p>
+      </section>
+    </div>
+
+    <section class="card qna" style="margin-top:16px">
+      <h2>Board‑Facing FAQ</h2>
+      <details>
+        <summary>What changed in Q4 and how did AI help</summary>
+        <p>We instrumented KPIs, flagged anomalies weekly, and used a standard CFO brief to frame decisions. The team moved from ad‑hoc prompts to a system with roles, constraints, and clear owners.</p>
+      </details>
+      <details>
+        <summary>What risks are we watching</summary>
+        <p>Conversion volatility, vendor SLAs, and policy shifts that add friction. Each has a trigger with a named owner and a pre‑approved response.</p>
+      </details>
+      <details>
+        <summary>How do we govern AI safely</summary>
+        <p>Human in the loop on key outputs, red‑team prompts for sensitive use cases, and a simple approval flow for any external data connection.</p>
+      </details>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h2>Publish this dashboard with GitHub Pages</h2>
+      <ol>
+        <li>Create a new GitHub repository and upload this file as <code>index.html</code>.</li>
+        <li>Open <strong>Settings → Pages</strong>, set <strong>Source</strong> to your default branch, then save.</li>
+        <li>Copy the public URL GitHub provides and share it in your recap email.</li>
+      </ol>
+      <p class="callout">Tip: keep links above fresh. You can edit this file in place on GitHub at any time.</p>
+    </section>
+
+    <div class="footer">
+      <p>Executive AI Masterclass · Week 4 · Dashboard</p>
+    </div>
+  </div>
+
+  <script>
+    // Theme toggle
+    const btn = document.getElementById('themeBtn');
+    function setTheme(mode) {
+      document.body.setAttribute('data-theme', mode);
+      try { localStorage.setItem('theme', mode); } catch (e) { }
+    }
+    btn.addEventListener('click', () => {
+      const cur = document.body.getAttribute('data-theme') || 'dark';
+      setTheme(cur === 'dark' ? 'light' : 'dark');
+    });
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved) setTheme(saved);
+    } catch (e) { }
+  </script>
+</body>
+</html>
